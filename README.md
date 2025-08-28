@@ -7,3 +7,4 @@ Locust simulates concurrent users making requests to a web application and helps
 ---
 
 ## 📂 Folder Structure
+# Frontend_testing_project
